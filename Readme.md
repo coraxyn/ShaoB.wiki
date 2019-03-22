@@ -1,4 +1,4 @@
-This file tries to explain ShaoB, small IRC bot.
+This file explains ShaoB, small IRC bot.
 
 ShaoB is pronounced Sh - ow - Bee.  Shao means ‘small’ in Mandarin Chinese.
 
@@ -11,38 +11,41 @@ In order to use ShaoB you will need:
 5 - shao.prof soon to be deprecated
 6 - shao.weather is user (nick) location information
 
-Currently these files must be placed in same directory as Shao executable.
+Currently these files must be placed in same directory as ShaoB executable.
 
 You will also need keys from:
 
-1 - https://developer.oxforddictionaries.com  API ID and key
-
+1 - https://developer.oxforddictionaries.com  API ID and key<br>
 2 - https://www.apixu.com API key
 
 Both these sites offer free limited ID and/or keys
 
 FILES:
 
-shao.8ball contains list of CRLF delimited pithy lines to respond to .8Ball command.  Knock yourself out.
+- shao.8ball contains list of CRLF delimited pithy lines to respond to .8Ball command.  Knock yourself out<br>
+- shao.config knows of the following parameters:<br>
 
-shao.config knows of the following parameters:
+Network: irc.freenode.net<br>
+Port: 6667<br>
+Channel: fpc<br>
+Username: ShaoB_<br>
+Password:<br>
+OEDAppID:<br>
+OEDKey:<br>
+APIXU:<br>
 
-Network: irc.freenode.net
-Port: 6667
-Channel: fpc
-Username: ShaoB_
-Password:
-OEDAppID: xxxxxxxxxx
-OEDKey: xxxxxxxxxxxxxxxxxxxxxx
-APIXU: xxxxxxxxxxxxxxxxxxx
-
-In order to run ShaoB requires Network:, Channel:, OEDAppID:, OEDKey:, and APIXU: parameters
-If Port: is absent 6667 is used
-If Channel: is not prefixed with # then one is added
-If Username: is absent then ShaoB is used
-If password is absent then it is assumed none is required
-OEDAppID and OEDKey are obtained from Oxford Dictionaries web site mentioned above
+In order to run ShaoB requires Network:, Channel:, OEDAppID:, OEDKey:, and APIXU: parameters<br>
+Network: tells ShaoB which IRC network to join<br?
+Port: is TPC port number to use.  If absent 6667 is used<br>
+Channel: tells ShaoB which IRC channel to join. If not prefixed with # then one is added. Channel is required<br>
+Username: tells ShaoB her user name or nick. If absent then ShaoB is used<br>
+Password: tells ShaoB login password for network. If absent then it is assumed none is required<br>
+OEDAppID and OEDKey are obtained from Oxford Dictionaries web site and allow access to dictionary.  Used for
 APIXU is obtained from APIXU site mentioned above
+
+- shao.ops is CRLF delimited file with names of ops in channel Channel:<br>
+- shao.prof contain profile information from .profile commands<br>
+- shao.weather contain location data for .weather command<p>
 
 BUILDING ShaoB:
 
