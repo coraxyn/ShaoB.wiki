@@ -16,6 +16,7 @@ Currently these files must be placed in same directory as Shao executable.
 You will also need keys from:
 
 1 - https://developer.oxforddictionaries.com  API ID and key
+
 2 - https://www.apixu.com API key
 
 Both these sites offer free limited ID and/or keys
