@@ -5,6 +5,6 @@ ShaoB is small IRC bot written in Object Pascal, FPC ( https://www.freepascal.or
 - [Readme text](https://github.com/coraxyn/ShaoB/wiki/Readme)
 - Compiling
 - Running
-- Commands
+- [Commands](https://github.com/coraxyn/ShaoB/wiki/Commands)
 
 Have fun!
