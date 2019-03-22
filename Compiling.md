@@ -9,12 +9,12 @@ Next get API keys from https://developer.oxforddictionaries.com This will provid
 
 Next compile program.
 
-Typical compiler command: /usr/local/bin/ppcx64 ShaoB.pas -gh -O2 -XX  -FU./intermediate-files/386 -Fu./intermediate-files/386 -k"  " -Fi"lib" -Fu"lib"
+Typical compiler command:<br>/usr/local/bin/ppcx64 ShaoB.pas -gh -O2 -XX  -FU./intermediate-files/386 -Fu./intermediate-files/386 -k"  " -Fi"lib" -Fu"lib"
 
--gh is to include heaptrace unit.  This is optional
--O2 (upper case letter Oh) optimizes code
--XX attempt to smart link units. Optional
--FU./intermediate-files/386 tell compiler to put intermediate file in sub-durectories
--Fi"lib" -Fu"lib" instructs compiler to look for non FPC file in 'lib' sub-derectory.  This is where Ararat Synapse source files should live
+-gh is to include heaptrace unit.  This is optional<br>
+-O2 (upper case letter Oh) optimizes code<br>
+-XX attempt to smart link units. Optional<br>
+-FU./intermediate-files/386 tell compiler to put intermediate file in sub-durectories<br>
+-Fi"lib" -Fu"lib" instructs compiler to look for non FPC file in 'lib' sub-derectory.  This is where Ararat Synapse source files should live<br>
 
 Hope this works for you
