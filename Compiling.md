@@ -2,8 +2,8 @@ Here are instructions to compile ShaoB.  If you wish, consider contributing your
 
 First, download all files in Source into single directory.  Then download latest stable build of Free Pascal Compiler from https://www.freepascal.org/download.html  
 
-Next download Ararat Synapse code from http://www.ararat.cz/synapse/doku.php/download
-Recommend this be put into 'lib' sub-directory.
+Next download Ararat Synapse source code from http://www.ararat.cz/synapse/doku.php/download
+Synapse will download tree of files. Only 'source' directory is needed. Recommend 'source' be put into 'lib' sub-directory under ShaoB.  
 
 Next get API keys from https://developer.oxforddictionaries.com This will provide OEDAppID and OEDKey, and  https://www.apixu.com for APIXU for APIXU.  These three parameters are required in shao.config file.  ShaoB will not start without these parameters.
 
