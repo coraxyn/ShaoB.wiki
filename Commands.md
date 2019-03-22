@@ -1,5 +1,5 @@
 Commands:
-– .8BALL – Returns snooty response to questions and comments
+– .8BALL – Returns snooty response to questions and comments<br>
 – .DEFINE word – Oxford English Definition definition of word
 – .DOF – Displays DoF URLs
 – .HELP – URL to this page
