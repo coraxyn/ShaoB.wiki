@@ -4,6 +4,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.DEFINE** word – Oxford English Definition definition of word<br>
 – **.DOF** – Displays DoF URLs<br>
 – **.HELP** – Link to this page<br>
+- **.NOTE nick text** - Saves text.  Next tine nick logs in text is written to channel<br>
 – **.OPS** – Maintained list of channel ops<br>
 – **.PROFILE** – Display your email, location, real name, and URL<br>
 – **.PROFILE nick**  – Display profile for nick, if it exists<br>
