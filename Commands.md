@@ -16,6 +16,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.PROFILE NAME _text_** – As above for NAME<br>
 – **.PROFILE NEW** – Create your blank profile<br>
 – **.PROFILE URL _text_** – As above for URL(s)<br>
+– **.SHAO _text_** – Same as 8Ball<br>
 – **.TIME _nick_** – Displays local time for nick<br>
 – **.SYNONYMS _word_** – Displays synomyms for word<br>
 – **.UP** – Display up time <br>
