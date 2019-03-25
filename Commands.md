@@ -4,6 +4,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.DEFINE** word – Oxford English Definition definition of word<br>
 – **.DOF** – Displays DoF URLs<br>
 – **.HELP** – Link to this page<br>
+– **.HOST** – Displays IRC host name<br>
 – **.NOTE nick text** - Saves text until next time nick joins or chats<br>
 – **.OPS** – Maintained list of channel ops<br>
 – **.PROFILE** – Display your email, location, real name, and URL<br>
