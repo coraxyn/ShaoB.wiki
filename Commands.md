@@ -9,7 +9,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.OPS** – Maintained list of channel ops<br>
 – **.PROFILE** – Display your email, location, real name, and URL<br>
 – **.PROFILE _nick_**  – Display profile for nick, if it exists<br>
-– **.PROFILE DELETE** -Remove your profile<br>
+– **.PROFILE DELETE** - Remove your profile<br>
 – **.PROFILE EMAIL _text_** – Modify EMAIL field. If blank then erases content of field<br>
 – **.PROFILE HELP** – Link to this page<br>
 – **.PROFILE LOCATION _text_** – As above for LOCATION<br>
