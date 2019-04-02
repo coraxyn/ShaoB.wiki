@@ -19,6 +19,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.PROFILE URL _text_** – As above for URL(s)<br>
 – **.SHAO _text_** – Same as 8Ball<br>
 – **.TIME _nick_** – Displays local time for nick<br>
+– **.SPACEX** – Displays information about next SpaceX launch<br>
 – **.SYNONYMS _word_** – Displays synomyms for word<br>
 – **.UP** – Display up time <br>
 – **.VERSION** – Displays version number for ShaoB<br>
