@@ -1,7 +1,8 @@
 This page shows commands that ShaoB knows about.  All commands have . (dot or period) prefix
 
 – **.8BALL _text_** – Returns snooty response to questions and comments<br>
-– **.DEFINE _word_** – Oxford English Definition definition of word<br>
+– **.ANAGRAM _word_** – Attempt to make anagram of word.  Sorry, no phrases<br>
+– **.DEFINE _word_** – Displays definition of word<br>
 – **.DOF** – Displays DoF URLs<br>
 – **.HELP** – Link to this page<br>
 – **.HOST** – Displays IRC host name<br>
