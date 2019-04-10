@@ -33,4 +33,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.WEATHER NEW** – Register nick<br>
 – **.WEATHER NEW _location_** – Register nick with < location ><br>
    NOTE: < location > is city or city, country or city, state/province and is comma delimited<br>
-– **.WIKI _word_ or _phrase_** – Displays first part of Wikipedia entry for word or phrase<br>
+– **.WIKI _word_ or _phrase_** – Displays first part of Wikipedia entry for word or phrase<p>
+<p>
+
+- Shao also does URL echo
