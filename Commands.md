@@ -19,10 +19,10 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.PROFILE NEW** – Create your blank profile<br>
 – **.PROFILE URL _text_** – As above for URL(s)<br>
 – **.SHAO _text_** – Same as 8Ball<br>
-– **.TIME _nick_** – Displays local time for nick<br>
-– **.TOPIC** – Displays channel topic<br>
 – **.SPACEX** – Displays information about next SpaceX launch<br>
 – **.SYNONYMS _word_** – Displays synomyms for word<br>
+– **.TIME _nick_** – Displays local time for nick<br>
+– **.TOPIC** – Displays channel topic<br>
 – **.UP** – Display up time <br>
 – **.VERSION** – Displays version number for ShaoB<br>
 – **.WEATHER** – Display your current local weather if nick is registered<br>
