@@ -38,4 +38,4 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.WIKI _word_ or _phrase_** – Displays first part of Wikipedia entry for word or phrase<p>
 <p>
 
-- Shao also does URL echo
+- Shao also does URL echo and reports on earthquakes larger or equal to magnitude 4.5
