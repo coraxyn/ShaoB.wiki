@@ -2,8 +2,9 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 
 – **.8BALL _text_** – Returns snooty response to questions and comments<br>
 – **.ANAGRAM _word_** – Attempt to make anagram of word.  Sorry, no phrases<br>
+– **.AURORA** – Displays norther and souther hemisphere aurora forecast URLs<br>
 – **.DEFINE _word_** – Displays definition of word<br>
-– **.DOF** – Displays DoF URLs<br>
+– **.DOF** – Displays Depth of Field calculator URLs<br>
 – **.HELP** – Link to this page<br>
 – **.HOST** – Displays IRC host name<br>
 – **.INFO _nick_** – Displays nickserv info about nick<br>
@@ -21,6 +22,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.PROFILE URL _text_** – As above for URL(s)<br>
 – **.SHAO _text_** – Same as 8Ball<br>
 – **.SPACEX** – Displays information about next SpaceX launch<br>
+– **.SUNSPOTS** – Displays sunspot count graph URL<br>
 – **.SYNONYMS _word_** – Displays synomyms for word<br>
 – **.TIME _nick_** – Displays local time for nick<br>
 – **.TOPIC** – Displays channel topic<br>
