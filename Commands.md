@@ -2,7 +2,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 
 – **.8BALL _text_** – Returns snooty response to questions and comments<br>
 – **.ANAGRAM _word_** – Attempt to make anagram of word.  Sorry, no phrases<br>
-– **.AURORA** – Displays norther and souther hemisphere aurora forecast URLs<br>
+– **.AURORA** – Displays northern and southern hemisphere aurora forecast URLs<br>
 – **.DEFINE _word_** – Displays definition of word<br>
 – **.DOF** – Displays Depth of Field calculator URLs<br>
 – **.HELP** – Link to this page<br>
