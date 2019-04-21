@@ -20,6 +20,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.PROFILE NAME _text_** – As above for NAME<br>
 – **.PROFILE NEW** – Create your blank profile<br>
 – **.PROFILE URL _text_** – As above for URL(s)<br>
+– **.RAP** – Displays URL for Random Astronomical Picture<br>
 – **.SHAO _text_** – Same as 8Ball<br>
 – **.SPACEX** – Displays information about next SpaceX launch<br>
 – **.SUNSPOTS** – Displays sunspot count graph URL<br>
