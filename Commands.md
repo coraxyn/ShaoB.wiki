@@ -11,6 +11,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.LAUNCH** – Displays next rocket lunch, world-wide<br>
 – **.NOTE _nick text_** - Saves text until next time nick joins or chats<br>
 – **.OPS** – Maintained list of channel ops<br>
+– **.PODCAST** – Displays URLs for Beyond Our World podcast<br>
 – **.PROFILE** – Display your email, location, real name, and URL<br>
 – **.PROFILE _nick_**  – Display profile for nick, if it exists<br>
 – **.PROFILE DELETE** - Remove your profile<br>
