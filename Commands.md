@@ -1,6 +1,7 @@
 This page shows commands that ShaoB knows about.  All commands have . (dot or period) prefix
 
 – **.8BALL _text_** – Returns snooty response to questions and comments<br>
+– **.ABOUT** – Displays short message describing ShaoB<br>
 – **.ANAGRAM _word_** – Attempt to make anagram of word.  Sorry, no phrases<br>
 – **.AURORA** – Displays northern and southern hemisphere aurora forecast URLs<br>
 – **.DEFINE _word_** – Displays definition of word<br>
