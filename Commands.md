@@ -7,7 +7,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.DEFINE _word_** – Displays definition of word<br>
 – **.DOF** – Displays Depth of Field calculator URLs<br>
 – **.HELP** – Link to this page<br>
-– **.HOST** – Displays IRC host name<br>
+– **.HOST** – Displays ShaoB's IRC host informarion<br>
 – **.INFO _nick_** – Displays nickserv info about nick<br>
 – **.LAUNCH** – Displays next rocket lunch, world-wide<br>
 – **.NOTE _nick text_** - Saves text until next time nick joins or chats<br>
