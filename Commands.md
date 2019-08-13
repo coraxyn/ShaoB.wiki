@@ -6,7 +6,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.AURORA** – Displays northern and southern hemisphere aurora forecast URLs<br>
 – **.DEFINE _word_** – Displays definition of word<br>
 – **.DOF** – Displays Depth of Field calculator URLs<br>
-– **.FPC _word_** – Displays definition of FPC (Free Pascal Compiler) function/procedure in RTL<br>
+– **.FPC _word_** – Displays definition from FPC (Free Pascal Compiler) /docs<br>
 – **.HELP** – Link to this page<br>
 – **.HOST** – Displays ShaoB's IRC host informarion<br>
 – **.INFO _nick_** – Displays nickserv info about nick<br>
