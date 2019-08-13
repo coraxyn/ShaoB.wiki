@@ -40,6 +40,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.WEATHER NEW _location_** – Register nick with < location ><br>
    NOTE: < location > is city or city, country or city, state/province and is comma delimited<br>
 – **.WIKI _word_ or _phrase_** – Displays first part of Wikipedia entry for word or phrase<p>
+– **.WIKIFP _word_ or _phrase_** – Displays Free Pascal wiki page titles and search url<p>
 <p>
 
 - Shao also does URL echo and reports on earthquakes larger or equal to magnitude 4.5
