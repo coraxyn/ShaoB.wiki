@@ -11,6 +11,8 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.HOST** – Displays ShaoB's IRC host informarion<br>
 – **.INFO _nick_** – Displays nickserv info about nick<br>
 – **.LAUNCH** – Displays next rocket lunch, world-wide<br>
+– **.LAZ _word_** – Displays Lazarus documentation from SourceForge<br>
+– **.MYSQL _word_** – Displays MySQL documentation<br>
 – **.NOTE _nick text_** - Saves text until next time nick joins or chats<br>
 – **.OPS** – Maintained list of channel ops<br>
 – **.PODCAST** – Displays URLs for Beyond Our World podcast<br>
@@ -26,6 +28,7 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.RAP** – Displays URL for Random Astronomical Picture<br>
 – **.SHAO _text_** – Same as 8Ball<br>
 – **.SPACEX** – Displays information about next SpaceX launch<br>
+– **.SQLITE _word_** – Displays SQLite documentation<br>
 – **.SUNSPOTS** – Displays sunspot count graph URL<br>
 – **.SYNONYMS _word_** – Displays synomyms for word<br>
 – **.TIME _nick_** – Displays local time for nick<br>
