@@ -4,12 +4,12 @@ This page shows commands that ShaoB knows about.  All commands have . (dot or pe
 – **.ABOUT** – Displays short message describing ShaoB<br>
 – **.ANAGRAM _word_** – Attempt to make anagram of word.  Sorry, no phrases<br>
 – **.AURORA** – Displays northern and southern hemisphere aurora forecast URLs<br>
+– **.CHANNELS** – List channels Shao is logged into<br>
 – **.DEFINE _word_** – Displays definition of word<br>
 – **.DOF** – Displays Depth of Field calculator URLs<br>
 – **.FPC _word_ or _phrase_** – Displays definitions from FPC (Free Pascal Compiler)<br>
 – **.HELP** – Link to this page<br>
 – **.HOST** – Displays ShaoB's IRC host informarion<br>
-– **.JOINS** – List channels Shao is logged into<br>
 – **.INFO _nick_** – Displays nickserv info about nick<br>
 – **.LAUNCH** – Displays next rocket lunch, world-wide<br>
 – **.LAZ _word_** – Displays Lazarus documentation from SourceForge<br>
